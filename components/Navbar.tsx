@@ -43,7 +43,7 @@ const Navbar = ({ toggleTheme, theme }: Props) => {
           </Button>
         </div>
       </div>
-      <div className='md:hidden'>
+      <div className='md:hidden float-right mt-2'>
         <Menu>
           <MenuButton
             className='text-white rounded-full'

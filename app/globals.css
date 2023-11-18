@@ -1,3 +1,14 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.desc-link {
+  color: #16b8a5;
+  text-decoration-thickness: 1px;
+  transition: text-decoration-thickness 3s;
+}
+
+.desc-link:hover {
+  color: #149d8d;
+  text-decoration-thickness: 2px;
+}

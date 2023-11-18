@@ -1,0 +1,160 @@
+{
+  "bio": {
+    "firstname": "Kaustubh",
+    "lastname": "Deshpande",
+    "occupation": "Software Engineer",
+    "description": "Master's in Computer Science from <Link href={'https://www.cardiff.ac.uk/'}>Cardiff University</Link>, ex-Full Stack Software Engineer at <Link href={'https://www.dozee.health/'}>Dozee</Link>",
+    "description_2": "I'm aim to contribute to solving real-world challenges and find joy in crafting innovative solutions.",
+    "image": "kaustubh.jpg",
+    "bio": "I really enjoy building applications",
+    "contactmessage": "Get in touch with me to receive further details, get coached or anything else.",
+    "email": "kaustubhjdeshpande@gmail.com",
+    "phone": "+44 7435689064",
+    "address": {
+      "street": "A:208 A The West Wing",
+      "city": "Cardiff",
+      "state": "United Kingdom",
+      "zip": "CF240JU"
+    },
+    "website": "https://www.linkedin.com/in/kaustubh285/",
+    "social": [
+      {
+        "socialName": "linkedin",
+        "url": "https://www.linkedin.com/in/kaustubh285/",
+        "icon": "fa fa-linkedin"
+      },
+      {
+        "socialName": "github",
+        "url": "http://github.com/kaustubh285",
+        "icon": "fa fa-github"
+      }
+    ]
+  },
+  "education": [
+    {
+      "school": "Cardiff University",
+      "degree": "Master of Science",
+      "graduated": "2023",
+      "description": "MSc in Advanced Computer Science"
+    },
+    {
+      "school": "Mumbai University",
+      "degree": "Bachelor's in Engineering",
+      "graduated": "2020",
+      "description": "Information Technology"
+    }
+  ],
+  "experience": [
+    {
+      "company": "COMSC-STEM",
+      "title": "STEM Ambassador",
+      "years": "Oct 2022 - Present",
+      "description": "Assist in delivering technology focused STEM education in schools, colleges and the community. Increasing awareness about the career opportunities offered in the field."
+    },
+    {
+      "company": "Dozee",
+      "title": "Fullstack Software Engineer",
+      "years": "February 2021 - August 2022",
+      "description": "Built an internal dashboard to display comprehensive patient data. Developed weekly health reports generation tool for Dozee customers. Built a desktop application for Linux based OS to configuring Dozee Hardware devices. Contributed towards the development of extracting PPG and ECG data from attached hardware."
+    },
+    {
+      "company": "Mirraw Online Services LTD",
+      "title": "Software Engineering Intern",
+      "years": "December 2019 - Feburary 2020   &&   June 2019 - July 2020",
+      "description": "Single-handedly built and deployed a dynamic and responsive emailing micro-service Integrated ThirdWatch (a fraud prevention engine) with the current system"
+    },
+    {
+      "company": "Studio23Architects",
+      "title": "Freelancer",
+      "years": "June 2019 - August 2019",
+      "description": "A complete website built and deployed for the company from scratch "
+    },
+    {
+      "company": "The Souled Store",
+      "title": "Software Engineering Intern",
+      "years": "June 2019 - August 2019",
+      "description": "Completed a solo project for a responsive emailing micro-service which updates the users on their order status."
+    }
+  ],
+  "projects": [
+    {
+      "title": "ROS Human conversation centroid",
+      "description": "A ROS package which identifies humans engaged in a conversation for easier navigation.",
+      "image": "Project-Ros.png",
+      "url": "https://www.youtube.com/watch?v=_SNKl1Pvg34"
+    },
+    {
+      "title": "Random Id Generator",
+      "description": "Is an NPM package for generating customizable random strings",
+      "image": "Project-Random.png",
+      "url": "https://www.npmjs.com/package/random-id-generate"
+    },
+    {
+      "title": "Weather Application",
+      "description": "A real time weahter app with graphs built in next and graphql",
+      "image": "Project-Weather.png",
+      "url": "https://weather.deshpande.page"
+    },
+    {
+      "title": "Ticketing Application",
+      "description": "An application to create and manage tasks for day to day activities",
+      "image": "Project-Ticket.png",
+      "url": "#"
+    },
+
+    {
+      "title": "Google Clone",
+      "description": "Google Clone built with ReactJS, Material UI and React Context Api",
+      "image": "Project-Google.png",
+      "url": "https://Google.deshpande.page"
+    },
+    {
+      "title": "Amazon Clone",
+      "description": "Amazon Clone built with ReactJS, Material UI and React Context Api",
+      "image": "Project-Amazon.png",
+      "url": "https://Amazon.deshpande.page"
+    },
+    {
+      "title": "Netflix Clone",
+      "description": "Netflix UX/UI Clone built with ReactJS, Material UI and TMDB",
+      "image": "Project-Netflix.png",
+      "url": "https://Netflix.deshpande.page"
+    },
+    {
+      "title": "Hulu Clone",
+      "description": "Hulu UX/UI Clone built with ReactJS, Material UI and TMBD",
+      "image": "Project-Hulu.png",
+      "url": "https://Hulu.deshpande.page"
+    },
+    {
+      "title": "Studio23Architects.in",
+      "description": "A website built and deployed from scratch for a Mumbai based company",
+      "image": "Project-Studio.png",
+      "url": "https://Studio23Architects.in"
+    },
+    {
+      "title": "Airbnb Clone",
+      "description": "Airbnb Clone UI/UX built with ReactJS, Material UI",
+      "image": "Project-Airbnb.png",
+      "url": "https://Airbnb.deshpande.page"
+    },
+    {
+      "title": "Discord Clone",
+      "description": "Discord Clone built with ReactJS, Material UI",
+      "image": "Project-Discord.png",
+      "url": "https://Discord-clone-b97e1.web.app"
+    },
+    {
+      "title": "Baymax",
+      "description": "A personal heathcare companion",
+      "image": "Project-Baymax.jpg",
+      "url": "https://github.com/kaustubh285"
+    },
+    {
+      "title": "Zoom Clone",
+      "description": "Zoom clone built using Node JS",
+      "image": "Project-Zoom.png",
+      "url": "https://calm-sands-55757.herokuapp.com/"
+    }
+  ]
+}
