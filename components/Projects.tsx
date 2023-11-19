@@ -14,25 +14,47 @@ const Projects = ({ projects }: Props) => {
   //   projects.map((project, key) => console.log(project.image));
   //   className={`bg-[url('/projects/${project.image}')]`}
   return (
-    <div className='bg-red-300 flex'>
-      {projects.map((project, key) => {
-        let backgroundStyle = {
-          backgroundImage: `url(${project.image})`,
-        };
-        return (
-          <div key={key} className='relative'>
-            <Image
-              src={`/projects/${project.image}`}
-              alt={project.title}
-              width={100}
-              height={100}
-              className='absolute top-0 left-0 right-0 bottom-0'
-            />
-            <p>{project.title}</p>
-          </div>
-        );
-      })}
-    </div>
+    <>
+      <div className='hidden md:flex justify-between cursor-pointer space-x-4 w-full my-11 project-row px-5'>
+        {projects.map((project, key) => (
+          <>
+            {project.cover === "" ? (
+              <></>
+            ) : (
+              <div key={key}>
+                <Image
+                  src={`/projects-cover/${project.cover}`}
+                  alt={project.title}
+                  width={500}
+                  height={200}
+                  className={` project-block shadow-2xl dark:shadow-none rounded-md hover:brightness-75`}
+                />
+              </div>
+            )}
+          </>
+        ))}
+      </div>
+
+      <div className='md:hidden flex justify-center items-center cursor-pointer space-x-4 w-full h-4/6 my-11 project-row '>
+        {projects.slice(0, 4).map((project, key) => (
+          <>
+            {project.cover === "" ? (
+              <></>
+            ) : (
+              <div key={key}>
+                <Image
+                  src={`/projects-cover/${project.cover}`}
+                  alt={project.title}
+                  width={200}
+                  height={200}
+                  className={` project-block shadow-2xl dark:shadow-none h-full object-contain rounded-md`}
+                />
+              </div>
+            )}
+          </>
+        ))}
+      </div>
+    </>
   );
 };
 

@@ -12,3 +12,11 @@
   color: #149d8d;
   text-decoration-thickness: 2px;
 }
+
+div.project-row > div:nth-of-type(odd) {
+  rotate: 2deg;
+}
+
+div.project-row > div:nth-of-type(even) {
+  rotate: -2deg;
+}

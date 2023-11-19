@@ -55,4 +55,5 @@ interface project {
   description: string;
   image: string;
   url: string;
+  cover: string;
 }

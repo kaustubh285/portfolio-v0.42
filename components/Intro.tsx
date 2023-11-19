@@ -8,7 +8,7 @@ type Props = {
 
 const Intro = ({ bio }: Props) => {
   return (
-    <div className='text-black dark:text-white flex py-3 pt-9 flex-col justify-start space-y-9 w-full'>
+    <div className='text-black dark:text-white flex py-3 pt-9 flex-col justify-start space-y-6 md:space-y-9 w-full'>
       {/* Image */}
       <div className=''>
         <Image
@@ -23,7 +23,8 @@ const Intro = ({ bio }: Props) => {
           }}
         />
       </div>
-      <p className='text-5xl font-bold'>{`Hi! I'm ${bio.firstname}.`}</p>
+      <p className='text-5xl font-bold'>{`Hi! I'm ${bio.firstname}.`} </p>
+
       <div className='text-lg w-full md:w-4/6'>
         {`Master's in Computer Science from`}{" "}
         <Link
@@ -45,7 +46,17 @@ const Intro = ({ bio }: Props) => {
       <div className='text-lg'>
         <p>{bio.description_2}</p>
       </div>
-
+      <div className='text-sm font-normal'>
+        <p>
+          Email:{" "}
+          <Link
+            className='text-[#16b8a5] underline'
+            href={`mailto:${bio.email}`}>
+            {bio.email}
+          </Link>
+        </p>
+        <p>Ph: {bio.phone}</p>
+      </div>
       <div className='flex space-x-1 items-center justify-start '>
         {bio.social.map(({ socialName, url, icon }, key) => (
           <Link

@@ -4,7 +4,7 @@
     "lastname": "Deshpande",
     "occupation": "Software Engineer",
     "description": "Master's in Computer Science from <Link href={'https://www.cardiff.ac.uk/'}>Cardiff University</Link>, ex-Full Stack Software Engineer at <Link href={'https://www.dozee.health/'}>Dozee</Link>",
-    "description_2": "I'm aim to contribute to solving real-world challenges and find joy in crafting innovative solutions.",
+    "description_2": "I aim to contribute to solving real-world challenges and find joy in crafting innovative solutions.",
     "image": "kaustubh.jpg",
     "bio": "I really enjoy building applications",
     "contactmessage": "Get in touch with me to receive further details, get coached or anything else.",
@@ -109,80 +109,93 @@
       "title": "ROS Human conversation centroid",
       "description": "A ROS package which identifies humans engaged in a conversation for easier navigation.",
       "image": "Project-Ros.png",
-      "url": "https://www.youtube.com/watch?v=_SNKl1Pvg34"
+      "url": "https://www.youtube.com/watch?v=_SNKl1Pvg34",
+      "cover": "Centroid.png"
     },
     {
       "title": "Random Id Generator",
       "description": "Is an NPM package for generating customizable random strings",
       "image": "Project-Random.png",
-      "url": "https://www.npmjs.com/package/random-id-generate"
+      "url": "https://www.npmjs.com/package/random-id-generate",
+      "cover": "Random.png"
     },
     {
       "title": "Weather Application",
       "description": "A real time weahter app with graphs built in next and graphql",
       "image": "Project-Weather.png",
-      "url": "https://weather.deshpande.page"
+      "url": "https://weather.deshpande.page",
+      "cover": "Weather.png"
     },
     {
       "title": "Ticketing Application",
       "description": "An application to create and manage tasks for day to day activities",
       "image": "Project-Ticket.png",
-      "url": "#"
+      "url": "#",
+      "cover": ""
     },
 
     {
       "title": "Google Clone",
       "description": "Google Clone built with ReactJS, Material UI and React Context Api",
       "image": "Project-Google.png",
-      "url": "https://Google.deshpande.page"
+      "url": "https://Google.deshpande.page",
+      "cover": "Google.png"
     },
     {
       "title": "Amazon Clone",
       "description": "Amazon Clone built with ReactJS, Material UI and React Context Api",
       "image": "Project-Amazon.png",
-      "url": "https://Amazon.deshpande.page"
+      "url": "https://Amazon.deshpande.page",
+      "cover": ""
     },
     {
       "title": "Netflix Clone",
       "description": "Netflix UX/UI Clone built with ReactJS, Material UI and TMDB",
       "image": "Project-Netflix.png",
-      "url": "https://Netflix.deshpande.page"
+      "url": "https://Netflix.deshpande.page",
+      "cover": "Netflix.png"
     },
     {
       "title": "Hulu Clone",
       "description": "Hulu UX/UI Clone built with ReactJS, Material UI and TMBD",
       "image": "Project-Hulu.png",
-      "url": "https://Hulu.deshpande.page"
+      "url": "https://Hulu.deshpande.page",
+      "cover": ""
     },
     {
       "title": "Studio23Architects.in",
       "description": "A website built and deployed from scratch for a Mumbai based company",
       "image": "Project-Studio.png",
-      "url": "https://Studio23Architects.in"
+      "url": "https://Studio23Architects.in",
+      "cover": "Studio.png"
     },
     {
       "title": "Airbnb Clone",
       "description": "Airbnb Clone UI/UX built with ReactJS, Material UI",
       "image": "Project-Airbnb.png",
-      "url": "https://Airbnb.deshpande.page"
+      "url": "https://Airbnb.deshpande.page",
+      "cover": ""
     },
     {
       "title": "Discord Clone",
       "description": "Discord Clone built with ReactJS, Material UI",
       "image": "Project-Discord.png",
-      "url": "https://Discord-clone-b97e1.web.app"
+      "url": "https://Discord-clone-b97e1.web.app",
+      "cover": ""
     },
     {
       "title": "Baymax",
       "description": "A personal heathcare companion",
       "image": "Project-Baymax.jpg",
-      "url": "https://github.com/kaustubh285"
+      "url": "https://github.com/kaustubh285",
+      "cover": ""
     },
     {
       "title": "Zoom Clone",
       "description": "Zoom clone built using Node JS",
       "image": "Project-Zoom.png",
-      "url": "https://calm-sands-55757.herokuapp.com/"
+      "url": "https://calm-sands-55757.herokuapp.com/",
+      "cover": ""
     }
   ]
 }

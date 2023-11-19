@@ -9,7 +9,7 @@ type Props = {
 };
 const Work = ({ experience, category, theme }: Props) => {
   return (
-    <div className='text-black dark:text-white border w-5/12 rounded-lg p-4 pt-0'>
+    <div className='text-black dark:text-white border md:w-5/12 rounded-lg p-4 pt-0'>
       <div className='text-lg my-3 flex items-center justify-start space-x-2'>
         {category === "work" ? (
           <>
@@ -49,9 +49,9 @@ const Work = ({ experience, category, theme }: Props) => {
               </Link>
 
               <div className='flex justify-between items-center w-full '>
-                <p className='text-gray-600 text-sm flex-1'>{title}</p>
+                <p className='text-zinc-400 text-sm flex-1'>{title}</p>
 
-                <div className='text-gray-600 text-xs text-right'>
+                <div className='text-zinc-400 text-xs text-right'>
                   {years.includes("&&") ? (
                     <>
                       <p>{years.split(" && ")[0]}</p>{" "}
