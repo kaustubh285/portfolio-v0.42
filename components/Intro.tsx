@@ -46,12 +46,12 @@ const Intro = ({ bio }: Props) => {
         <p>{bio.description_2}</p>
       </div>
 
-      <div className='flex space-x-4 items-center justify-start '>
+      <div className='flex space-x-1 items-center justify-start '>
         {bio.social.map(({ socialName, url, icon }, key) => (
           <Link
             href={url}
             key={key}
-            className='flex items-center justify-center flex-col space-y-2'>
+            className='flex items-center justify-center flex-col rounded-lg space-y-2 p-2 hover:shadow-md dark:hover:shadow-sm dark:hover:shadow-white'>
             {socialName === "github" ? (
               <svg
                 viewBox='0 0 98 96'
@@ -73,7 +73,6 @@ const Intro = ({ bio }: Props) => {
                 height={`35`}
               />
             )}
-            <p>{socialName}</p>
           </Link>
         ))}
       </div>

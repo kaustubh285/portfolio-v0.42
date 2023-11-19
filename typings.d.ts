@@ -1,7 +1,8 @@
 interface resume {
   bio: bio;
   education: education[];
-  experience: work[];
+  experience: experience[];
+  other?: experience[];
   projects: project[];
 }
 
@@ -41,11 +42,12 @@ interface education {
   description: string;
 }
 
-interface work {
+interface experience {
   company: string;
   title: string;
   years: string;
   description: string;
+  url: string;
 }
 
 interface project {
