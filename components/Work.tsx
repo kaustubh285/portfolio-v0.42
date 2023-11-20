@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -5,9 +6,9 @@ import React from "react";
 type Props = {
   experience: experience[];
   category: string;
-  theme: string;
 };
-const Work = ({ experience, category, theme }: Props) => {
+const Work = ({ experience, category }: Props) => {
+  const theme = localStorage.getItem("theme");
   return (
     <div className='text-black dark:text-white border md:w-5/12 rounded-lg p-4 pt-0'>
       <div className='text-lg my-3 flex items-center justify-start space-x-2'>

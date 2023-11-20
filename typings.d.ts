@@ -2,6 +2,7 @@ interface resume {
   bio: bio;
   education: education[];
   experience: experience[];
+  timeline: timeline[];
   other?: experience[];
   projects: project[];
 }
@@ -56,4 +57,12 @@ interface project {
   image: string;
   url: string;
   cover: string;
+}
+
+interface timeline {
+  organisation: string;
+  title: string;
+  years: string;
+  description: string;
+  url: string;
 }
