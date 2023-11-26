@@ -1,14 +1,19 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
+import React, { useEffect, useState } from "react";
 
 type Props = {
   experience: experience[];
   category: string;
 };
 const Work = ({ experience, category }: Props) => {
-  const theme = localStorage.getItem("theme");
+  let [theme, setTheme] = useState("dark");
+  useEffect(() => {
+    setTheme(
+      document.documentElement.classList.contains("dark") ? "dark" : "light"
+    );
+  }, []);
   return (
     <div className='text-black dark:text-white border md:w-5/12 rounded-lg p-4 pt-0'>
       <div className='text-lg my-3 flex items-center justify-start space-x-2'>

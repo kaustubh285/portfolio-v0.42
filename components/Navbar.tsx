@@ -19,26 +19,24 @@ import { useRouter } from "next/navigation";
 import { usePathname } from "next/navigation";
 
 import { useEffect, useState } from "react";
+import NavUnderline from "./NavUnderline";
 
 const Navbar = () => {
   const router = useRouter();
   const currentPage = usePathname();
-  console.log(currentPage);
-  const [theme, setTheme] = useState(localStorage.getItem("theme") || "dark");
+  const [theme, setTheme] = useState(
+    document.documentElement.classList.contains("dark") ? "dark" : "light"
+  );
   const toggleTheme = () => {
     setTheme((currentTheme) => (currentTheme === "dark" ? "light" : "dark"));
   };
   // green 22, 184, 166
 
   useEffect(() => {
-    if (theme === "dark") {
+    if (theme === "dark" && typeof window !== "undefined") {
       document.documentElement.classList.add("dark");
-      localStorage.setItem("theme", "dark");
-      localStorage.setItem("chakra-ui-color-mode", "light");
     } else {
       document.documentElement.classList.remove("dark");
-      localStorage.setItem("theme", "light");
-      localStorage.setItem("chakra-ui-color-mode", "light");
     }
   }, [theme]);
 
@@ -46,38 +44,40 @@ const Navbar = () => {
   return (
     <>
       <div className=' hidden md:flex justify-between items-center'>
-        <div className='pr-8'>
-          {currentPage !== "/" && (
-            <Link href={"/"} className=' cursor-pointer'>
-              <Image
-                src='/kaustubh.jpg'
-                width={"25"}
-                height={"25"}
-                alt='profilePic'
-                className='rounded-full h-16 w-16'
-                objectFit='cover'
-                style={{
-                  objectFit: "cover",
-                }}
-              />
-            </Link>
-          )}
-        </div>
-        <div className='flex justify-between items-center space-x-8 px-7 py-3 rounded-full text-sm shadow-md dark:bg-[#252529] dark:text-white dark:border-lg dark:border-white'>
+        <div className='pr-8'></div>
+        <div className='flex justify-between items-center space-x-8 px-7  rounded-full text-sm shadow-md dark:bg-[#252529] dark:text-white dark:border-lg dark:border-white'>
+          <Link
+            href={"/"}
+            className={`hover:text-[#16b8a5] cursor-pointer py-3 ${
+              currentPage === "/" && " relative text-[#16b8a5]"
+              // "border-b-2 h-full border-[#1698b8]"
+            }`}>
+            Home
+            {currentPage === "/" && <NavUnderline />}
+          </Link>
           <Link
             href={"/projects"}
-            className='hover:text-[#16b8a5] cursor-pointer'>
+            className={`hover:text-[#16b8a5] cursor-pointer py-3 ${
+              currentPage === "/projects" && " relative text-[#16b8a5]"
+            }`}>
             Projects
+            {currentPage === "/projects" && <NavUnderline />}
           </Link>
           <Link
             href={"/timeline"}
-            className='hover:text-[#16b8a5] cursor-pointer'>
+            className={`hover:text-[#16b8a5] cursor-pointer py-3 ${
+              currentPage === "/timeline" && " relative text-[#16b8a5]"
+            }`}>
             Employment & Education
+            {currentPage === "/timeline" && <NavUnderline />}
           </Link>
           <Link
             href={"/chronicles"}
-            className='hover:text-[#16b8a5] cursor-pointer'>
+            className={`hover:text-[#16b8a5] cursor-pointer py-3 ${
+              currentPage === "/chronicles" && " relative text-[#16b8a5]"
+            }`}>
             Coding Chronicles
+            {currentPage === "/chronicles" && <NavUnderline />}
           </Link>
         </div>
 
@@ -99,25 +99,7 @@ const Navbar = () => {
         </div>
       </div>
       <div className='md:hidden mt-2 flex space-x-3 justify-between items-center'>
-        {currentPage !== "/" && (
-          <Link href={"/"} className=' cursor-pointer'>
-            <Image
-              src='/kaustubh.jpg'
-              width={"25"}
-              height={"25"}
-              alt='profilePic'
-              className='rounded-full h-16 w-16'
-              objectFit='cover'
-              style={{
-                objectFit: "cover",
-              }}
-            />
-          </Link>
-        )}
-        <div
-          className={`float-right flex flex-row-reverse space-x-2 ${
-            currentPage !== "/" ? "" : "w-full"
-          }`}>
+        <div className={`float-right flex flex-row-reverse space-x-2 w-full`}>
           <Menu>
             <MenuButton
               className='dark:text-white rounded-full ml-2'
@@ -133,11 +115,11 @@ const Navbar = () => {
               Menu <ChevronDownIcon />
             </MenuButton>
             <MenuList className='bg-[#ECEFF4]'>
-              {/* <MenuItem command='⌘T'>New Tab</MenuItem>
-            <MenuItem command='⌘N'>New Window</MenuItem>
-            <MenuItem command='⌘⇧N'>Open Closed Tab</MenuItem>
-          <MenuItem command='⌘O'>Open File...</MenuItem> */}
-
+              <MenuItem
+                onClick={() => router.push("/")}
+                className='hover:text-[#16b8a5] cursor-pointer'>
+                Home
+              </MenuItem>
               <MenuItem
                 onClick={() => router.push("/projects")}
                 className='hover:text-[#16b8a5] cursor-pointer'>

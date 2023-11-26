@@ -1,4 +1,3 @@
-"use client";
 import Intro from "@/components/Introcomponents";
 import Navbar from "@/components/Navbarcomponents";
 import Image from "next/image";
@@ -9,7 +8,15 @@ import Work from "@/components/Workcomponents";
 import Footer from "@/components/Footercomponents";
 
 export default function Home() {
-  const { bio, education, experience, other, projects }: resume = resumeData;
+  const {
+    bio,
+    education,
+    experience,
+    timeline,
+    other,
+    projects,
+    chronicles,
+  }: resume = resumeData;
 
   // console.log(bio, education, experience, projects);
   return (

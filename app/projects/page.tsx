@@ -1,5 +1,4 @@
 import React from "react";
-
 import Navbar from "@/components/Navbarcomponents";
 import resumeData from "../../lib/resumeData.json";
 import Image from "next/image";
@@ -18,25 +17,34 @@ const page = () => {
           <Navbar />
         </div>
         <div className='w-full md:w-5/6 my-10'>
-          <div className='grid grid-cols-1 md:grid-cols-3 gap-4'>
+          <h2 className='text-black dark:text-white text-3xl  font-semibold'>{`Some things I've built`}</h2>
+          <h3 className='mt-8 text-md dark:text-zinc-400'>
+            Dive into the heart of my coding narrative, where each line of code
+            holds a story, from LeetCode challenges to project tales, life
+            hacks, and the soundtrack of my coding journey.
+          </h3>
+          <div className='grid grid-cols-1 md:grid-cols-3 gap-4 mt-5'>
             {projects.map((project, key) => (
               <div
-                className=' cursor-pointer  dark:text-white hover:bg-[#ECEFF4] dark:hover:bg-[#252529] p-3 rounded-md'
+                className='group cursor-pointer  dark:text-white hover:bg-[#ECEFF4] dark:hover:bg-[#252529] p-3 rounded-lg'
                 key={key}>
                 <Link
                   href={project.url ? project.url : "#"}
-                  className='flex justify-center space-x-4 items-center '>
+                  target='_blank'
+                  className='flex flex-col justify-center space-y-4 items-start '>
                   <Image
                     src={`/projects/${project.image}`}
                     alt={project.title}
-                    width={80}
-                    height={50}
+                    width={55}
+                    height={55}
                     className={`shadow-2xl dark:shadow-none object-contain rounded-md`}
                   />
-                  <div className='flex flex-col space-y-2'>
+                  <div className='flex flex-1 flex-col space-y-2'>
                     <p className='text-md font-semibold'>{project.title}</p>
                     <p className='text-sm'>{project.description}</p>
-                    <div className=' text-xs text-zinc-400'>{project.url}</div>
+                    <div className='group-hover:text-[#16b8a5] text-xs text-zinc-400'>
+                      {project.url}
+                    </div>
                   </div>
                 </Link>
               </div>

@@ -1,5 +1,7 @@
+"use client";
 import { url } from "inspector";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 import React from "react";
 
 type Props = {
@@ -7,12 +9,7 @@ type Props = {
 };
 
 const Projects = ({ projects }: Props) => {
-  function getRndInteger(min: number, max: number) {
-    return Math.floor(Math.random() * (max - min)) + min;
-  }
-
-  //   projects.map((project, key) => console.log(project.image));
-  //   className={`bg-[url('/projects/${project.image}')]`}
+  const router = useRouter();
   return (
     <>
       <div className='hidden md:flex justify-between cursor-pointer space-x-4 w-full my-11 project-row px-5'>
@@ -21,7 +18,7 @@ const Projects = ({ projects }: Props) => {
             {project.cover === "" ? (
               <></>
             ) : (
-              <div key={key}>
+              <div key={key} onClick={() => router.push("/projects")}>
                 <Image
                   src={`/projects-cover/${project.cover}`}
                   alt={project.title}
@@ -41,7 +38,7 @@ const Projects = ({ projects }: Props) => {
             {project.cover === "" ? (
               <></>
             ) : (
-              <div key={key}>
+              <div key={key} onClick={() => router.push("/projects")}>
                 <Image
                   src={`/projects-cover/${project.cover}`}
                   alt={project.title}

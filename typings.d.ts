@@ -5,6 +5,7 @@ interface resume {
   timeline: timeline[];
   other?: experience[];
   projects: project[];
+  chronicles: chronicle[];
 }
 
 interface bio {
@@ -65,4 +66,17 @@ interface timeline {
   years: string;
   description: string;
   url: string;
+}
+
+interface chronicle {
+  section: string;
+  description?: string;
+  data: chronicleSubsection[];
+  fallback?: string;
+}
+interface chronicleSubsection {
+  name: string;
+  url: string;
+  img?: string;
+  description: string;
 }

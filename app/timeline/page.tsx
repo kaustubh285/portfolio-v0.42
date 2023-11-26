@@ -10,13 +10,20 @@ const Page = () => {
   console.log(completeTimeline);
 
   return (
-    <div className='flex h-fit min-h-screen justify-center text-black bg-[#ECEFF4] dark:bg-black overflow-hidden overflow-y-scroll'>
+    <div className='flex h-fit min-h-screen justify-center text-black bg-[#ECEFF4] dark:bg-black overflow-hidden'>
       <div className='w-full md:w-5/6 pt-3 min-h-screen px-7 md:px-14 bg-white dark:bg-[#18181b] z-99'></div>
-      <div className='absolute w-full md:w-5/6 pt-3 h-full  px-7 md:px-14 z-2 flex flex-col items-center overflow-x-hidden'>
+
+      <div className='absolute w-full pt-3 h-screen px-7 md:px-14 py-6  z-2 flex flex-col items-center overflow-x-hidden overflow-y-scroll'>
         <div className='w-full md:w-5/6'>
           <Navbar />
         </div>
-        <div className='max-w-2xl mx-auto'>
+        <div className='w-full md:w-5/6 my-10'>
+          <h2 className='text-black dark:text-white text-3xl font-semibold'>{`A simple timeline of things`}</h2>
+          <h3 className='mt-8 text-md dark:text-zinc-400'>
+            Dive into the heart of my coding narrative, where each line of code
+            holds a story, from LeetCode challenges to project tales, life
+            hacks, and the soundtrack of my coding journey.
+          </h3>
           <ol className='relative border-l border-gray-200 dark:border-gray-700'>
             {/* reference - https://tailwindcomponents.com/component/tailwind-css-timeline */}
 

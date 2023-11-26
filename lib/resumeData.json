@@ -250,7 +250,7 @@
     },
     {
       "title": "Baymax",
-      "description": "A personal heathcare companion",
+      "description": "Inspired by disney `Baymax`, a python code suggests home remedies for some basic medical conditions etc, running on an Rpi with a speaker and a mic connected.",
       "image": "Project-Baymax.jpg",
       "url": "#",
       "cover": ""
@@ -261,6 +261,77 @@
       "image": "Project-Zoom.png",
       "url": "https://calm-sands-55757.herokuapp.com/",
       "cover": ""
+    }
+  ],
+  "chronicles": [
+    {
+      "section": "Soundtrack of Code",
+      "description": "Ever wonder what's playing while I'm deep in code? Check out my coding playlist, and who knows, we might share some favorite tunes!",
+      "data": [
+        {
+          "name": "Studio Ghibli Nature Loop",
+          "url": "https://www.youtube.com/watch?v=z9Ug-3qhrwY",
+          "description": ""
+        },
+        {
+          "name": "Studio Ghibli Piano Collection",
+          "url": "https://www.youtube.com/watch?v=Sx4xVyXHl60",
+          "description": ""
+        },
+        {
+          "name": "Disney Movies Piano Collection",
+          "url": "https://www.youtube.com/watch?v=6qqhhRKPJ6g",
+          "description": ""
+        },
+        {
+          "name": "Pixar OST Piano Cover Collection",
+          "url": "https://www.youtube.com/watch?v=oKj5wOJejsk",
+          "description": ""
+        }
+      ],
+      "fallback": ""
+    },
+    {
+      "section": "Book Nook",
+      "description": "Peek into my current reads, future bucketlist and favorite tech-related books. Let's share recommendations and build a virtual book club!",
+      "data": [
+        {
+          "name": "Halt Station India",
+          "url": "https://www.goodreads.com/book/show/23767738-halt-station-india",
+          "img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1418326303i/23767738.jpg",
+          "description": ""
+        },
+        {
+          "name": "'Surely You're Joking, Mr. Feynman!': Adventures of a Curious Character",
+          "url": "https://www.goodreads.com/book/show/35167685-surely-you-re-joking-mr-feynman?ref=nav_sb_ss_1_7",
+          "img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1504936953i/35167685.jpg",
+          "description": ""
+        },
+        {
+          "name": "The Ultimate Hitchhiker's Guide to the Galaxy",
+          "url": "https://www.goodreads.com/book/show/13.The_Ultimate_Hitchhiker_s_Guide_to_the_Galaxy?ref=nav_sb_ss_2_10",
+          "img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1404613595i/13.jpg",
+          "description": ""
+        },
+        {
+          "name": "A Prisoner of Birth",
+          "url": "https://www.goodreads.com/book/show/1611988.A_Prisoner_of_Birth?ref=nav_sb_ss_1_17",
+          "img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1442339900i/1611988.jpg",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "section": "Tech tales",
+      "description": "Explore stories behind my projects, innovative tech  articles I've come across and more... From eureka moments to coding challenges, I'll take you behind the scenes of my tech adventures.",
+      "data": [],
+      "fallback": "Uncovering fascinating tech articles.May cause unexpected bursts of tech curiosity and occasional 'aha' moments. Stay tuned!"
+    },
+    {
+      "section": "LeetCode Adventures",
+      "description": "Dive into the intriguing LeetCode problems that caught my attention.",
+      "data": [],
+      "fallback": "Currently decoding the secrets of the coding universe—please stand by for the thrilling tales of conquering LeetCode challenges. No algorithms were harmed during the making of this placeholder."
     }
   ]
 }
