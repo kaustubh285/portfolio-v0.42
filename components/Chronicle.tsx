@@ -7,7 +7,7 @@ type Props = {
   chronicle: chronicle;
 };
 const Chronicle = ({ chronicle }: Props) => {
-  console.log(chronicle);
+  // console.log(chronicle);
   const { section, data, description, fallback } = chronicle;
   return (
     <div className='text-black dark:text-white border w-full rounded-lg p-4 pt-0'>

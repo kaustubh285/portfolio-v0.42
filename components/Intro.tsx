@@ -25,8 +25,8 @@ const Intro = ({ bio }: Props) => {
       </div>
       <p className='text-5xl font-bold'>{`Hi! I'm ${bio.firstname}.`} </p>
 
-      <div className='text-lg w-full md:w-4/6'>
-        {`Master's in Computer Science from`}{" "}
+      <div className='text-lg w-full md:w-9/12'>
+        {`MSc in Advanced Computer Science from`}{" "}
         <Link
           className='text-[#16b8a5] underline desc-link'
           href={"https://www.cardiff.ac.uk/"}>
@@ -46,7 +46,7 @@ const Intro = ({ bio }: Props) => {
       <div className='text-lg'>
         <p>{bio.description_2}</p>
       </div>
-      <div className='text-sm font-normal'>
+      <div className='text-md font-normal'>
         <p>
           Email:{" "}
           <Link

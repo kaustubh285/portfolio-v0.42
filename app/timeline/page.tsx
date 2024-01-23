@@ -7,7 +7,7 @@ import { useRouter } from "next/navigation";
 const Page = () => {
   const router = useRouter();
   const completeTimeline: timeline[] = timeline;
-  console.log(completeTimeline);
+  // console.log(completeTimeline);
 
   return (
     <div className='flex h-fit min-h-screen justify-center text-black bg-[#ECEFF4] dark:bg-black overflow-hidden'>

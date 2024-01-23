@@ -25,7 +25,8 @@ const Navbar = () => {
   const router = useRouter();
   const currentPage = usePathname();
   const [theme, setTheme] = useState(
-    document.documentElement.classList.contains("dark") ? "dark" : "light"
+    // document?.documentElement?.classList.contains("dark") ? "dark" : "light"
+    "dark"
   );
   const toggleTheme = () => {
     setTheme((currentTheme) => (currentTheme === "dark" ? "light" : "dark"));
@@ -34,13 +35,12 @@ const Navbar = () => {
 
   useEffect(() => {
     if (theme === "dark" && typeof window !== "undefined") {
-      document.documentElement.classList.add("dark");
+      document?.documentElement?.classList.add("dark");
     } else {
-      document.documentElement.classList.remove("dark");
+      document?.documentElement?.classList.remove("dark");
     }
   }, [theme]);
 
-  console.log(theme);
   return (
     <>
       <div className=' hidden md:flex justify-between items-center'>
@@ -82,7 +82,7 @@ const Navbar = () => {
         </div>
 
         <div className={theme === "light" ? "text-black" : ""}>
-          <Button
+          {/* <Button
             className={
               "hover:text-[#16b8a5] " +
               (theme === "dark"
@@ -95,7 +95,7 @@ const Navbar = () => {
             ) : (
               <MoonIcon />
             )}
-          </Button>
+          </Button> */}
         </div>
       </div>
       <div className='md:hidden mt-2 flex space-x-3 justify-between items-center'>
@@ -138,7 +138,7 @@ const Navbar = () => {
             </MenuList>
           </Menu>
 
-          <Button
+          {/* <Button
             className={
               "hover:text-[#16b8a5] " +
               (theme === "light"
@@ -147,7 +147,7 @@ const Navbar = () => {
             }
             onClick={() => toggleTheme()}>
             {theme === "light" ? <SunIcon /> : <MoonIcon />}
-          </Button>
+          </Button> */}
         </div>
       </div>
     </>

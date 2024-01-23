@@ -1,6 +1,7 @@
 "use client";
 import { url } from "inspector";
 import Image from "next/image";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import React from "react";
 
@@ -18,14 +19,16 @@ const Projects = ({ projects }: Props) => {
             {project.cover === "" ? (
               <></>
             ) : (
-              <div key={key} onClick={() => router.push("/projects")}>
-                <Image
-                  src={`/projects-cover/${project.cover}`}
-                  alt={project.title}
-                  width={500}
-                  height={200}
-                  className={` project-block shadow-2xl dark:shadow-none rounded-md hover:brightness-75`}
-                />
+              <div key={key} className='cursor-pointer'>
+                <Link key={key} href={project.url} target='_blank'>
+                  <Image
+                    src={`/projects-cover/${project.cover}`}
+                    alt={project.title}
+                    width={500}
+                    height={200}
+                    className={` project-block shadow-2xl dark:shadow-none rounded-md hover:brightness-75`}
+                  />
+                </Link>
               </div>
             )}
           </>
@@ -38,14 +41,16 @@ const Projects = ({ projects }: Props) => {
             {project.cover === "" ? (
               <></>
             ) : (
-              <div key={key} onClick={() => router.push("/projects")}>
-                <Image
-                  src={`/projects-cover/${project.cover}`}
-                  alt={project.title}
-                  width={200}
-                  height={200}
-                  className={` project-block shadow-2xl dark:shadow-none h-full object-contain rounded-md`}
-                />
+              <div key={key}>
+                <Link key={key} href={project.url} target='_blank'>
+                  <Image
+                    src={`/projects-cover/${project.cover}`}
+                    alt={project.title}
+                    width={200}
+                    height={200}
+                    className={` project-block shadow-2xl dark:shadow-none h-full object-contain rounded-md`}
+                  />
+                </Link>
               </div>
             )}
           </>
