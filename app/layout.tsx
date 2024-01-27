@@ -4,6 +4,7 @@ import { Inter } from "next/font/google";
 import { Providers } from "./providers";
 import { ColorModeScript } from "@chakra-ui/react";
 import theme from "@/lib/themecomponents";
+import { Analytics } from "@vercel/analytics/react";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -20,14 +21,18 @@ export default function RootLayout({
 }) {
   return (
     <html
-      lang='en'
-      data-theme='dark'
+      lang="en"
+      data-theme="dark"
       style={{ colorScheme: "dark" }}
-      className='dark'>
+      className="dark"
+    >
       <body className={inter.className}>
         <ColorModeScript initialColorMode={theme.config.initialColorMode} />
 
-        <Providers>{children}</Providers>
+        <Providers>
+          {children}
+          <Analytics />
+        </Providers>
       </body>
     </html>
   );
