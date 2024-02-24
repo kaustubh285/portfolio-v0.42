@@ -41,7 +41,7 @@
     {
       "organisation": "COMSC-STEM",
       "title": "STEM Ambassador",
-      "years": "Oct 2022 - Present",
+      "years": "Oct 2022 - Sept 2023",
       "description": "Assist in delivering technology focused STEM education in schools, colleges and the community. Increasing awareness about the career opportunities offered in the field.",
       "url": "https://www.cardiff.ac.uk/cardiff-institute-tissue-engineering-repair/public-engagement/stem-ambassadors"
     },
@@ -171,6 +171,13 @@
   ],
   "projects": [
     {
+      "title": "Screenshot Organizer",
+      "description": "A Python code that uses the LLaVa model from Ollama package to categorise images.",
+      "image": "Project-Snap.png",
+      "url": "https://www.youtube.com/watch?v=_SNKl1Pvg34",
+      "cover": "Snap.png"
+    },
+    {
       "title": "Human conversation centroid",
       "description": "A ROS package which identifies humans engaged in a conversation for easier navigation.",
       "image": "Project-Ros1.png",
@@ -218,7 +225,7 @@
       "description": "Netflix UX/UI Clone built with ReactJS, Material UI and TMDB",
       "image": "Project-Netflix.png",
       "url": "https://Netflix.deshpande.page",
-      "cover": "Netflix.png"
+      "cover": ""
     },
     {
       "title": "Hulu Clone",
