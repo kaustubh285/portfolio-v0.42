@@ -28,7 +28,7 @@ export default function RootLayout({
 		>
 			<body className={inter.className}>
 				<div className="fixed top-4 left-6 md:left-auto md:right-6 z-50 dont-panic">
-					DON'T PANIC
+					{"DON'T PANIC"}
 				</div>
 				<ColorModeScript initialColorMode={theme.config.initialColorMode} />
 
