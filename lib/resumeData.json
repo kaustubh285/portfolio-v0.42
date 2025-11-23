@@ -1,344 +1,411 @@
 {
-  "bio": {
-    "firstname": "Kaustubh",
-    "lastname": "Deshpande",
-    "occupation": "Software Engineer",
-    "description": "Master's in Computer Science from <Link href={'https://www.cardiff.ac.uk/'}>Cardiff University</Link>, ex-Full Stack Software Engineer at <Link href={'https://www.dozee.health/'}>Dozee</Link>",
-    "description_2": "I aim to contribute to solving real-world challenges and find joy in crafting innovative solutions.",
-    "image": "kaustubh.jpg",
-    "bio": "I really enjoy building applications",
-    "contactmessage": "Get in touch with me to receive further details, get coached or anything else.",
-    "email": "kaustubhjdeshpande@gmail.com",
-    "phone": "+44 7435689064",
-    "address": {
-      "street": "A:208 A The West Wing",
-      "city": "Cardiff",
-      "state": "United Kingdom",
-      "zip": "CF240JU"
-    },
-    "website": "https://www.linkedin.com/in/kaustubh285/",
-    "social": [
-      {
-        "socialName": "linkedin",
-        "url": "https://www.linkedin.com/in/kaustubh285/",
-        "icon": "fa fa-linkedin"
-      },
-      {
-        "socialName": "github",
-        "url": "http://github.com/kaustubh285",
-        "icon": "fa fa-github"
-      }
-    ]
-  },
-  "timeline": [
-    {
-      "organisation": "Cardiff University",
-      "title": "Master of Science",
-      "years": "Sept 2023",
-      "description": "MSc in Advanced Computer Science",
-      "url": "https://www.cardiff.ac.uk/"
-    },
-    {
-      "organisation": "COMSC-STEM",
-      "title": "STEM Ambassador",
-      "years": "Oct 2022 - Sept 2023",
-      "description": "Assist in delivering technology focused STEM education in schools, colleges and the community. Increasing awareness about the career opportunities offered in the field.",
-      "url": "https://www.cardiff.ac.uk/cardiff-institute-tissue-engineering-repair/public-engagement/stem-ambassadors"
-    },
-    {
-      "organisation": "Dozee",
-      "title": "Fullstack Software Engineer",
-      "years": "Feb 2021 - Aug 2022",
-      "description": "Built an internal dashboard to display comprehensive patient data. Developed weekly health reports generation tool for Dozee customers. Built a desktop application for Linux based OS to configuring Dozee Hardware devices. Contributed towards the development of extracting PPG and ECG data from attached hardware.",
-      "url": "https://dozee.health/"
-    },
-    {
-      "organisation": "Ekasta Tech",
-      "title": "Fullstack Software Engineer",
-      "years": "Oct 2020 - Feb 2021",
-      "description": "Constructed and deployed an internal dashboard which displayed sales and management information.Collaborated on the development of a customer-facing e-commerce platform for retailers",
-      "url": "https://yourstory.com/companies/ekasta"
-    },
-    {
-      "organisation": "University of Mumbai",
-      "title": "Bachelor's in Engineering",
-      "years": "Oct 2020",
-      "description": "Information Technology",
-      "url": "https://www.cardiff.ac.uk/"
-    },
-    {
-      "organisation": "Mirraw Online Services LTD",
-      "title": "Software Engineering Intern",
-      "years": "Jun 2020 - Jul 2020",
-      "description": "Integrated ThirdWatch (a fraud prevention engine) with the current system. Contributed to a day to day task tracker system",
-      "url": "https://www.mirraw.com/"
-    },
-    {
-      "organisation": "Studio23Architects",
-      "title": "Freelancer",
-      "years": "Mar 2020",
-      "description": "A complete website built and deployed for the company from scratch ",
-      "url": "https://studio23architects.in/"
-    },
-    {
-      "organisation": "Mirraw Online Services LTD",
-      "title": "Software Engineering Intern",
-      "years": "Dec 2019 - Feb 2020",
-      "description": "Single-handedly built and deployed a dynamic and responsive emailing micro-service",
-      "url": "https://www.mirraw.com/"
-    },
-    {
-      "organisation": "The Souled Store",
-      "title": "Software Engineering Intern",
-      "years": "Jun 2019 - Aug 2019",
-      "description": "Completed a solo project for a responsive emailing micro-service which updates the users on their order status.",
-      "url": "https://www.thesouledstore.com/"
-    }
-  ],
-  "education": [
-    {
-      "school": "Cardiff University",
-      "degree": "Master of Science",
-      "graduated": "2023",
-      "description": "MSc in Advanced Computer Science"
-    },
-    {
-      "school": "Mumbai University",
-      "degree": "Bachelor's in Engineering",
-      "graduated": "2020",
-      "description": "Information Technology"
-    }
-  ],
-  "experience": [
-    {
-      "company": "COMSC-STEM",
-      "title": "STEM Ambassador",
-      "years": "Oct 2022 - Present",
-      "description": "Assist in delivering technology focused STEM education in schools, colleges and the community. Increasing awareness about the career opportunities offered in the field.",
-      "url": "https://www.cardiff.ac.uk/cardiff-institute-tissue-engineering-repair/public-engagement/stem-ambassadors"
-    },
-    {
-      "company": "Dozee",
-      "title": "Fullstack Software Engineer",
-      "years": "Feb 2021 - Aug 2022",
-      "description": "Built an internal dashboard to display comprehensive patient data. Developed weekly health reports generation tool for Dozee customers. Built a desktop application for Linux based OS to configuring Dozee Hardware devices. Contributed towards the development of extracting PPG and ECG data from attached hardware.",
-      "url": "https://dozee.health/"
-    },
-    {
-      "company": "Mirraw Online Services LTD",
-      "title": "Software Engineering Intern",
-      "years": "Dec 2019 - Feb 2020 && Jun 2019 - Jul 2020",
-      "description": "Single-handedly built and deployed a dynamic and responsive emailing micro-service Integrated ThirdWatch (a fraud prevention engine) with the current system",
-      "url": "https://www.mirraw.com/"
-    },
-    {
-      "company": "Studio23Architects",
-      "title": "Freelancer",
-      "years": "Jun 2019 - Aug 2019",
-      "description": "A complete website built and deployed for the company from scratch ",
-      "url": "https://studio23architects.in/"
-    },
-    {
-      "company": "The Souled Store",
-      "title": "Software Engineering Intern",
-      "years": "Jun 2019 - Aug 2019",
-      "description": "Completed a solo project for a responsive emailing micro-service which updates the users on their order status.",
-      "url": "https://www.thesouledstore.com/"
-    }
-  ],
-  "other": [
-    {
-      "company": "Cardiff University",
-      "title": "Cybersecurity x Data-Science Hackathon Winners",
-      "years": "Mar 2023",
-      "description": "Demonstrated expertise in cybersecurity and data science through a winning performance at a university-level hackathon, showcasing problem-solving and analytical skills",
-      "url": "https://www.cardiff.ac.uk/"
-    },
-    {
-      "company": "Thane Toastmasters",
-      "title": "Vice President Education",
-      "years": "Jan 2021 - Jul 2021",
-      "description": "Held leadership roles as Club Secretary and Vice President of Education at a local Toastmasters Club, demonstrating strong organisational and communication skills while fostering a collaborative learning environment.",
-      "url": "https://www.toastmasters.org/Find-a-Club/02017422-thanetoastmastersclub"
-    },
-    {
-      "company": "Thane Toastmasters",
-      "title": "Secretary",
-      "years": "Jun 2020 - Dec 2020",
-      "description": "Held leadership roles as Club Secretary and Vice President of Education at a local Toastmasters Club, demonstrating strong organisational and communication skills while fostering a collaborative learning environment.",
-      "url": "https://www.toastmasters.org/Find-a-Club/02017422-thanetoastmastersclub"
-    }
-  ],
-  "projects": [
-    {
-      "title": "Screenshot Organizer",
-      "description": "A Python code that uses the LLaVa model from Ollama package to categorise images.",
-      "image": "Project-Snap.png",
-      "url": "https://www.youtube.com/watch?v=_SNKl1Pvg34",
-      "cover": "Snap.png"
-    },
-    {
-      "title": "Human conversation centroid",
-      "description": "A ROS package which identifies humans engaged in a conversation for easier navigation.",
-      "image": "Project-Ros1.png",
-      "url": "https://www.youtube.com/watch?v=_SNKl1Pvg34",
-      "cover": "Centroid.png"
-    },
-    {
-      "title": "Random Id Generator",
-      "description": "Is an NPM package for generating customizable random strings",
-      "image": "Project-Random.png",
-      "url": "https://www.npmjs.com/package/random-id-generate",
-      "cover": "Random.png"
-    },
-    {
-      "title": "Weather Application",
-      "description": "A real time weahter app with graphs built in next and graphql",
-      "image": "Project-Weather.png",
-      "url": "https://weather.deshpande.page",
-      "cover": "Weather.png"
-    },
-    {
-      "title": "Ticketing Application",
-      "description": "An application to create and manage tasks for day to day activities",
-      "image": "Project-Ticket.png",
-      "url": "#",
-      "cover": ""
-    },
-
-    {
-      "title": "Google Clone",
-      "description": "Google Clone built with ReactJS, Material UI and React Context Api",
-      "image": "Project-Google.png",
-      "url": "https://Google.deshpande.page",
-      "cover": "Google.png"
-    },
-    {
-      "title": "Amazon Clone",
-      "description": "Amazon Clone built with ReactJS, Material UI and React Context Api",
-      "image": "Project-Amazon.png",
-      "url": "https://Amazon.deshpande.page",
-      "cover": ""
-    },
-    {
-      "title": "Netflix Clone",
-      "description": "Netflix UX/UI Clone built with ReactJS, Material UI and TMDB",
-      "image": "Project-Netflix.png",
-      "url": "https://Netflix.deshpande.page",
-      "cover": ""
-    },
-    {
-      "title": "Hulu Clone",
-      "description": "Hulu UX/UI Clone built with ReactJS, Material UI and TMBD",
-      "image": "Project-Hulu.png",
-      "url": "https://Hulu.deshpande.page",
-      "cover": ""
-    },
-    {
-      "title": "Studio23Architects.in",
-      "description": "A website built and deployed from scratch for a Mumbai based company",
-      "image": "Project-Studio.png",
-      "url": "https://Studio23Architects.in",
-      "cover": "Studio.png"
-    },
-    {
-      "title": "Airbnb Clone",
-      "description": "Airbnb Clone UI/UX built with ReactJS, Material UI",
-      "image": "Project-Airbnb.png",
-      "url": "https://Airbnb.deshpande.page",
-      "cover": ""
-    },
-    {
-      "title": "Discord Clone",
-      "description": "Discord Clone built with ReactJS, Material UI",
-      "image": "Project-Discord.png",
-      "url": "https://Discord-clone-b97e1.web.app",
-      "cover": ""
-    },
-    {
-      "title": "Baymax",
-      "description": "Inspired by disney `Baymax`, a python code suggests home remedies for some basic medical conditions etc, running on an Rpi with a speaker and a mic connected.",
-      "image": "Project-Baymax.jpg",
-      "url": "#",
-      "cover": ""
-    },
-    {
-      "title": "Zoom Clone",
-      "description": "Zoom clone built using Node JS",
-      "image": "Project-Zoom.png",
-      "url": "https://calm-sands-55757.herokuapp.com/",
-      "cover": ""
-    }
-  ],
-  "chronicles": [
-    {
-      "section": "Soundtrack of Code",
-      "description": "Ever wonder what's playing while I'm deep in code? Check out my coding playlist, and who knows, we might share some favorite tunes!",
-      "data": [
-        {
-          "name": "Studio Ghibli Nature Loop",
-          "url": "https://www.youtube.com/watch?v=z9Ug-3qhrwY",
-          "description": ""
-        },
-        {
-          "name": "Studio Ghibli Piano Collection",
-          "url": "https://www.youtube.com/watch?v=Sx4xVyXHl60",
-          "description": ""
-        },
-        {
-          "name": "Disney Movies Piano Collection",
-          "url": "https://www.youtube.com/watch?v=6qqhhRKPJ6g",
-          "description": ""
-        },
-        {
-          "name": "Pixar OST Piano Cover Collection",
-          "url": "https://www.youtube.com/watch?v=oKj5wOJejsk",
-          "description": ""
-        }
-      ],
-      "fallback": ""
-    },
-    {
-      "section": "Book Nook",
-      "description": "Peek into my current reads, future bucketlist and favorite tech-related books. Let's share recommendations and build a virtual book club!",
-      "data": [
-        {
-          "name": "Halt Station India",
-          "url": "https://www.goodreads.com/book/show/23767738-halt-station-india",
-          "img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1418326303i/23767738.jpg",
-          "description": ""
-        },
-        {
-          "name": "'Surely You're Joking, Mr. Feynman!': Adventures of a Curious Character",
-          "url": "https://www.goodreads.com/book/show/35167685-surely-you-re-joking-mr-feynman?ref=nav_sb_ss_1_7",
-          "img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1504936953i/35167685.jpg",
-          "description": ""
-        },
-        {
-          "name": "The Ultimate Hitchhiker's Guide to the Galaxy",
-          "url": "https://www.goodreads.com/book/show/13.The_Ultimate_Hitchhiker_s_Guide_to_the_Galaxy?ref=nav_sb_ss_2_10",
-          "img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1404613595i/13.jpg",
-          "description": ""
-        },
-        {
-          "name": "A Prisoner of Birth",
-          "url": "https://www.goodreads.com/book/show/1611988.A_Prisoner_of_Birth?ref=nav_sb_ss_1_17",
-          "img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1442339900i/1611988.jpg",
-          "description": ""
-        }
-      ]
-    },
-    {
-      "section": "Tech tales",
-      "description": "Explore stories behind my projects, innovative tech  articles I've come across and more... From eureka moments to coding challenges, I'll take you behind the scenes of my tech adventures.",
-      "data": [],
-      "fallback": "Uncovering fascinating tech articles.May cause unexpected bursts of tech curiosity and occasional 'aha' moments. Stay tuned!"
-    },
-    {
-      "section": "LeetCode Adventures",
-      "description": "Dive into the intriguing LeetCode problems that caught my attention.",
-      "data": [],
-      "fallback": "Currently decoding the secrets of the coding universe—please stand by for the thrilling tales of conquering LeetCode challenges. No algorithms were harmed during the making of this placeholder."
-    }
-  ]
+	"bio": {
+		"firstname": "Kaustubh",
+		"lastname": "Deshpande",
+		"occupation": "Software Engineer",
+		"description": "Freelancer based out of London. Master's in Computer Science from <Link href={'https://www.cardiff.ac.uk/'}>Cardiff University</Link>, ex-Full Stack Software Engineer at <Link href={'https://www.dozee.health/'}>Dozee</Link>",
+		"description_3": "My mission? To debug real-world problems with the same intensity I use to debug code at 3 AM - just with more coffee and fewer typos.",
+		"description_2": "I tell robots and computer what to do",
+		"description_4": "... sometimes they listen.",
+		"image": "kaustubh.jpg",
+		"bio": "I really enjoy building applications",
+		"contactmessage": "Get in touch with me to receive further details, get coached or anything else.",
+		"email": "kaustubhjdeshpande@gmail.com",
+		"alternateEmail": "kaustubh@deshpande.page",
+		"phone": "",
+		"address": {},
+		"website": "https://www.linkedin.com/in/kaustubh285/",
+		"social": [
+			{
+				"socialName": "linkedin",
+				"url": "https://www.linkedin.com/in/kaustubh285/",
+				"icon": "fa fa-linkedin"
+			},
+			{
+				"socialName": "github",
+				"url": "http://github.com/kaustubh285",
+				"icon": "fa fa-github"
+			}
+		]
+	},
+	"timeline": [
+		{
+			"organisation": "Nila",
+			"title": "Software Development Engineer",
+			"years": "Jul 2025 - Present",
+			"description": "Simplifying cross-border elder care @ Nila.",
+			"url": "https://www.nilacares.com/"
+		},
+		{
+			"organisation": "Self Employed",
+			"title": "Freelance Software Engineer",
+			"years": "Sept 2024 - March 2025",
+			"description": "Worked with a London based stealth-mode healthcare startup to design, develop, and deploy applications for private clinics using Vue.js, NestJS, and Docker. Contributing to a PhD research project in socially aware robot navigation by developing a computer vision module.",
+			"url": ""
+		},
+		{
+			"organisation": "Cardiff University",
+			"title": "Master of Science",
+			"years": "2024",
+			"description": "MSc in Advanced Computer Science",
+			"url": "https://www.cardiff.ac.uk/"
+		},
+		{
+			"organisation": "COMSC-STEM",
+			"title": "STEM Ambassador",
+			"years": "Oct 2022 - Sept 2023",
+			"description": "Assist in delivering technology focused STEM education in schools, colleges and the community. Increasing awareness about the career opportunities offered in the field.",
+			"url": "https://www.cardiff.ac.uk/cardiff-institute-tissue-engineering-repair/public-engagement/stem-ambassadors"
+		},
+		{
+			"organisation": "Dozee",
+			"title": "Software Development Engineer",
+			"years": "Feb 2021 - Aug 2022",
+			"description": "Built dashboards to display comprehensive patient data. Developed a systematic reports framework to handle reports requests dynamically with proper versioning, and variation for Dozee customers / clinics or hospitals. Built a desktop application for Linux to configure Dozee Hardware devices. Worked with the RnD team to develop an application for extracting PPG and ECG data from attached hardware.",
+			"url": "https://dozee.health/"
+		},
+		{
+			"organisation": "Ekasta Tech",
+			"title": "Software Development Engineer",
+			"years": "Oct 2020 - Feb 2021",
+			"description": "Constructed and deployed an internal dashboard which displayed sales and management information. Collaborated on the development of a customer-facing e-commerce platform for retailers.",
+			"url": "https://yourstory.com/companies/ekasta"
+		},
+		{
+			"organisation": "University of Mumbai",
+			"title": "Bachelor's in Engineering",
+			"years": "Oct 2020",
+			"description": "Information Technology",
+			"url": "https://www.cardiff.ac.uk/"
+		},
+		{
+			"organisation": "Mirraw Online Services LTD",
+			"title": "Software Engineering",
+			"years": "Dec 2019 - Jul 2020",
+			"description": "Single-handedly built and deployed a dynamic and responsive emailing micro-service. Integrated ThirdWatch (a fraud prevention engine) with the current system. Contributed to a day to day task tracker system.",
+			"url": "https://www.mirraw.com/"
+		},
+		{
+			"organisation": "Studio23Architects",
+			"title": "Freelancer",
+			"years": "Mar 2020",
+			"description": "A complete website built and deployed for the company from scratch ",
+			"url": "https://studio23architects.in/"
+		},
+		{
+			"organisation": "The Souled Store",
+			"title": "Software Engineering Intern",
+			"years": "Jun 2019 - Aug 2019",
+			"description": "Completed a solo project for a responsive emailing micro-service which updates the users on their order status.",
+			"url": "https://www.thesouledstore.com/"
+		}
+	],
+	"education": [
+		{
+			"school": "Cardiff University",
+			"degree": "Master of Science",
+			"graduated": "2023",
+			"description": "MSc in Advanced Computer Science"
+		},
+		{
+			"school": "Mumbai University",
+			"degree": "Bachelor's in Engineering",
+			"graduated": "2020",
+			"description": "Information Technology"
+		}
+	],
+	"experience": [
+		{
+			"company": "Nila",
+			"title": "Software Development Engineer",
+			"years": "Present",
+			"description": "Simplifying cross-border elder care @ Nila.",
+			"url": "https://www.nilacares.com/"
+		},
+		{
+			"company": "Self Employed",
+			"title": "Freelance Software Engineer",
+			"years": "Aug 2024 - March 2025",
+			"description": "Worked with a London based stealth-mode healthcare startup to design, develop, and deploy applications for private clinics using Vue.js, NestJS, and Docker. Contributing to a PhD research project in socially aware robot navigation by developing a computer vision module.",
+			"url": "https://www.linkedin.com/in/kaustubh285/"
+		},
+		{
+			"company": "Dozee",
+			"title": "Software Development Engineer",
+			"years": "Feb 2021 - Aug 2022",
+			"description": "Built an internal dashboard to display comprehensive patient data. Developed weekly health reports generation tool for Dozee customers. Built a desktop application for Linux based OS to configuring Dozee Hardware devices. Contributed towards the development of extracting PPG and ECG data from attached hardware.",
+			"url": "https://dozee.health/"
+		},
+		{
+			"company": "Mirraw Online Services LTD",
+			"title": "Software Engineering Intern",
+			"years": "Dec 2019 - Feb 2020 && Jun 2019 - Jul 2020",
+			"description": "Single-handedly built and deployed a dynamic and responsive emailing micro-service Integrated ThirdWatch (a fraud prevention engine) with the current system",
+			"url": "https://www.mirraw.com/"
+		},
+		{
+			"company": "Studio23Architects",
+			"title": "Freelancer",
+			"years": "Jun 2019 - Aug 2019",
+			"description": "A complete website built and deployed for the company from scratch ",
+			"url": "https://studio23architects.in/"
+		},
+		{
+			"company": "The Souled Store",
+			"title": "Software Engineering Intern",
+			"years": "Jun 2019 - Aug 2019",
+			"description": "Completed a solo project for a responsive emailing micro-service which updates the users on their order status.",
+			"url": "https://www.thesouledstore.com/"
+		}
+	],
+	"other": [
+		{
+			"company": "Cardiff University",
+			"title": "Cybersecurity x Data-Science Hackathon Winners",
+			"years": "Mar 2023",
+			"description": "Demonstrated expertise in cybersecurity and data science through a winning performance at a university-level hackathon, showcasing problem-solving and analytical skills",
+			"url": "https://www.cardiff.ac.uk/"
+		},
+		{
+			"company": "Thane Toastmasters",
+			"title": "Vice President Education",
+			"years": "Jan 2021 - Jul 2021",
+			"description": "Held leadership roles as Club Secretary and Vice President of Education at a local Toastmasters Club, demonstrating strong organisational and communication skills while fostering a collaborative learning environment.",
+			"url": "https://www.toastmasters.org/Find-a-Club/02017422-thanetoastmastersclub"
+		},
+		{
+			"company": "Thane Toastmasters",
+			"title": "Secretary",
+			"years": "Jun 2020 - Dec 2020",
+			"description": "Held leadership roles as Club Secretary and Vice President of Education at a local Toastmasters Club, demonstrating strong organisational and communication skills while fostering a collaborative learning environment.",
+			"url": "https://www.toastmasters.org/Find-a-Club/02017422-thanetoastmastersclub"
+		}
+	],
+	"projects": [
+		{
+			"title": "DevOrbit",
+			"description": "A VS Code productivity extension with a scratchpad, to-do list, reminders, focus timer, quick links, and more.",
+			"image": "in-progress",
+			"url": "",
+			"cover": ""
+		},
+		{
+			"title": "UnifiedServe",
+			"description": "Co-building a centralized restaurant & café platform: POS, employee management, attendance, table and booking management, rota scheduling, and more.",
+			"image": "in-progress",
+			"url": "https://Amazon.deshpande.page",
+			"cover": ""
+		},
+		{
+			"title": "Dabba",
+			"description": "A browser extension that sandboxes external links—provides a domain overview, opens each link in an isolated environment, and only loads it in the main browser after confirmation.",
+			"image": "in-progress",
+			"url": "https://Amazon.deshpande.page",
+			"cover": ""
+		},
+		{
+			"title": "Event Horizon",
+			"description": "Interactive web application designed to provide up-to-date information on natural events such as wildfires, volcanoes, ice caps melting, thunderstorms etc.",
+			"image": "Project-Event.png",
+			"url": "https://event-horizon-mzsl.vercel.app",
+			"cover": "Event.png"
+		},
+		{
+			"title": "Pitch Percept",
+			"description": "Perceiving the football pitch like never before with the help of a custom trained YOLO model and OpenCV.",
+			"image": "Project-PitchPercept.png",
+			"url": "https://github.com/kaustubh285/football_analysis_yolo/",
+			"cover": "PitchPercept.png"
+		},
+		{
+			"title": "Screenshot Organizer",
+			"description": "A Python code that uses the LLaVa model from Ollama package to categorise images.",
+			"image": "Project-Snap.png",
+			"url": "https://github.com/kaustubh285/snap-sort",
+			"cover": "Snap.png"
+		},
+		{
+			"title": "Human conversation centroid",
+			"description": "A ROS package which identifies humans engaged in a conversation for easier navigation.",
+			"image": "Project-Ros1.png",
+			"url": "https://www.youtube.com/watch?v=_SNKl1Pvg34",
+			"cover": "Centroid.png"
+		},
+		{
+			"title": "TFL Payment System Simulation",
+			"description": "This project simulates the payment system design for Transport for London (TFL). Includes implementation of a Gatekeeper, Waypointer and Farecollector.",
+			"image": "Project-TFL.png",
+			"url": "https://github.com/kaustubh285/tfl-payment-simulation",
+			"cover": "TFL.png"
+		},
+		{
+			"title": "Random Id Generator",
+			"description": "Is an NPM package for generating customizable random strings",
+			"image": "Project-Random.png",
+			"url": "https://www.npmjs.com/package/random-id-generate",
+			"cover": ""
+		},
+		{
+			"title": "Python Tetris Engine",
+			"description": "The engine model is a grid that where pieces enter from top and come to rest at the bottom, as if pulled down by gravity. Filled rows disappear, and any higher rows drop into the vacated space",
+			"image": "Project-Tetris.png",
+			"url": "https://github.com/kaustubh285/tetris_python",
+			"cover": "Tetris.png"
+		},
+		{
+			"title": "MortyDex - A Rick and Morty Project",
+			"description": "The project functions similarly to a Pokedex, offering a grid of characters and detailed information page about each.",
+			"image": "Project-MortyDex.png",
+			"url": "https://fullstack-rick-n-morty.vercel.app/",
+			"cover": "MortyDex.png"
+		},
+		{
+			"title": "Weather Application",
+			"description": "A real time weahter app with graphs built in next and graphql",
+			"image": "Project-Weather.png",
+			"url": "https://weather.deshpande.page",
+			"cover": ""
+		},
+		{
+			"title": "Ticketing Application",
+			"description": "An application to create and manage tasks for day to day activities",
+			"image": "Project-Ticket.png",
+			"url": "#",
+			"cover": ""
+		},
+		{
+			"title": "Google Clone",
+			"description": "Google Clone built with ReactJS, Material UI and React Context Api",
+			"image": "Project-Google.png",
+			"url": "https://Google.deshpande.page",
+			"cover": ""
+		},
+		{
+			"title": "Amazon Clone",
+			"description": "Amazon Clone built with ReactJS, Material UI and React Context Api",
+			"image": "Project-Amazon.png",
+			"url": "https://Amazon.deshpande.page",
+			"cover": ""
+		},
+		{
+			"title": "Netflix Clone",
+			"description": "Netflix UX/UI Clone built with ReactJS, Material UI and TMDB",
+			"image": "Project-Netflix.png",
+			"url": "https://Netflix.deshpande.page",
+			"cover": ""
+		},
+		{
+			"title": "Hulu Clone",
+			"description": "Hulu UX/UI Clone built with ReactJS, Material UI and TMBD",
+			"image": "Project-Hulu.png",
+			"url": "https://Hulu.deshpande.page",
+			"cover": ""
+		},
+		{
+			"title": "Studio23Architects.in",
+			"description": "A website built and deployed from scratch for a Mumbai based company",
+			"image": "Project-Studio.png",
+			"url": "https://Studio23Architects.in",
+			"cover": ""
+		},
+		{
+			"title": "Airbnb Clone",
+			"description": "Airbnb Clone UI/UX built with ReactJS, Material UI",
+			"image": "Project-Airbnb.png",
+			"url": "https://Airbnb.deshpande.page",
+			"cover": ""
+		},
+		{
+			"title": "Discord Clone",
+			"description": "Discord Clone built with ReactJS, Material UI",
+			"image": "Project-Discord.png",
+			"url": "https://Discord-clone-b97e1.web.app",
+			"cover": ""
+		},
+		{
+			"title": "Baymax",
+			"description": "Inspired by disney `Baymax`, a python code suggests home remedies for some basic medical conditions etc, running on an Rpi with a speaker and a mic connected.",
+			"image": "Project-Baymax.jpg",
+			"url": "#",
+			"cover": ""
+		},
+		{
+			"title": "Zoom Clone",
+			"description": "Zoom clone built using Node JS",
+			"image": "Project-Zoom.png",
+			"url": "https://calm-sands-55757.herokuapp.com/",
+			"cover": ""
+		}
+	],
+	"chronicles": [
+		{
+			"section": "Soundtrack of Code",
+			"description": "Some of my favorite background music and piano collections that keep me company while coding away into the night.",
+			"data": [
+				{
+					"name": "Studio Ghibli Nature Loop",
+					"url": "https://www.youtube.com/watch?v=z9Ug-3qhrwY",
+					"description": ""
+				},
+				{
+					"name": "Studio Ghibli Piano Collection",
+					"url": "https://www.youtube.com/watch?v=Sx4xVyXHl60",
+					"description": ""
+				},
+				{
+					"name": "Disney Movies Piano Collection",
+					"url": "https://www.youtube.com/watch?v=6qqhhRKPJ6g",
+					"description": ""
+				},
+				{
+					"name": "Pixar OST Piano Cover Collection",
+					"url": "https://www.youtube.com/watch?v=oKj5wOJejsk",
+					"description": ""
+				}
+			],
+			"fallback": ""
+		},
+		{
+			"section": "Book Nook",
+			"description": "Step into my unreal library of current reads, future bucketlist and favorite tech-related books",
+			"data": [
+				{
+					"name": "Halt Station India",
+					"url": "https://www.goodreads.com/book/show/23767738-halt-station-india",
+					"img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1418326303i/23767738.jpg",
+					"description": ""
+				},
+				{
+					"name": "'Surely You're Joking, Mr. Feynman!': Adventures of a Curious Character",
+					"url": "https://www.goodreads.com/book/show/35167685-surely-you-re-joking-mr-feynman?ref=nav_sb_ss_1_7",
+					"img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1504936953i/35167685.jpg",
+					"description": ""
+				},
+				{
+					"name": "The Ultimate Hitchhiker's Guide to the Galaxy",
+					"url": "https://www.goodreads.com/book/show/13.The_Ultimate_Hitchhiker_s_Guide_to_the_Galaxy?ref=nav_sb_ss_2_10",
+					"img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1404613595i/13.jpg",
+					"description": ""
+				},
+				{
+					"name": "A Prisoner of Birth",
+					"url": "https://www.goodreads.com/book/show/1611988.A_Prisoner_of_Birth?ref=nav_sb_ss_1_17",
+					"img": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1442339900i/1611988.jpg",
+					"description": ""
+				}
+			]
+		},
+		{
+			"section": "Tech tales",
+			"description2": "Explore stories behind my projects, innovative tech  articles I've come across and more... From eureka moments to coding challenges, I'll take you behind the scenes of my tech adventures.",
+			"data": [],
+			"fallback": "Kaustubh's claude code says : He's uncovering fascinating tech articles. May cause unexpected bursts of tech curiosity and occasional 'aha' moments. Stay tuned!"
+		},
+		{
+			"section": "LeetCode Adventures",
+			"description2": "Dive into the intriguing LeetCode problems that caught my attention.",
+			"data": [],
+			"fallback": "GH Copilot: we're currently decoding the secrets of the coding universe—please stand by for the thrilling tales of conquering LeetCode challenges. No algorithms were harmed during the making of this placeholder."
+		}
+	]
 }

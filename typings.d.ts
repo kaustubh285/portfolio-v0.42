@@ -14,10 +14,12 @@ interface bio {
   occupation: string;
   description: string;
   description_2: string;
+  description_4: string;
   image: string;
   bio: string;
   contactmessage: string;
   email: string;
+  alternateEmail?: string;
   phone: string;
   address: address;
   website: string;
@@ -31,10 +33,10 @@ interface social {
 }
 
 interface address {
-  street: string;
-  city: string;
-  state: string;
-  zip: string;
+  street?: string;
+  city?: string;
+  state?: string;
+  zip?: string;
 }
 
 interface education {

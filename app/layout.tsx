@@ -9,31 +9,34 @@ import { Analytics } from "@vercel/analytics/react";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Kaustubh Deshpande",
-  description:
-    "Kaustubh Deshpande Portfolio website built in Next and hosted on Vercel",
+	title: "Kaustubh Deshpande",
+	description:
+		"Kaustubh Deshpande Portfolio website built in Next and hosted on Vercel",
 };
 
 export default function RootLayout({
-  children,
+	children,
 }: {
-  children: React.ReactNode;
+	children: React.ReactNode;
 }) {
-  return (
-    <html
-      lang="en"
-      data-theme="dark"
-      style={{ colorScheme: "dark" }}
-      className="dark"
-    >
-      <body className={inter.className}>
-        <ColorModeScript initialColorMode={theme.config.initialColorMode} />
+	return (
+		<html
+			lang="en"
+			data-theme="dark"
+			style={{ colorScheme: "dark" }}
+			className="dark"
+		>
+			<body className={inter.className}>
+				<div className="fixed top-4 left-6 md:left-auto md:right-6 z-50 dont-panic">
+					DON'T PANIC
+				</div>
+				<ColorModeScript initialColorMode={theme.config.initialColorMode} />
 
-        <Providers>
-          {children}
-          <Analytics />
-        </Providers>
-      </body>
-    </html>
-  );
+				<Providers>
+					{children}
+					<Analytics />
+				</Providers>
+			</body>
+		</html>
+	);
 }
