@@ -5,7 +5,7 @@
 		"occupation": "Software Engineer",
 		"description": "Freelancer based out of London. Master's in Computer Science from <Link href={'https://www.cardiff.ac.uk/'}>Cardiff University</Link>, ex-Full Stack Software Engineer at <Link href={'https://www.dozee.health/'}>Dozee</Link>",
 		"description_3": "My mission? To debug real-world problems with the same intensity I use to debug code at 3 AM - just with more coffee and fewer typos.",
-		"description_2": "I tell robots and computer what to do",
+		"description_2": "I tell robots and computers what to do",
 		"description_4": "... sometimes they listen.",
 		"image": "kaustubh.jpg",
 		"bio": "I really enjoy building applications",
@@ -183,6 +183,13 @@
 	],
 	"projects": [
 		{
+			"title": "Flux-Cap",
+			"description": "A git-aware CLI context manager for ADHD developers",
+			"image": "Project-FluxCap.png",
+			"url": "https://github.com/kaustubh285/flux-cap",
+			"cover": "FluxCap.png"
+		},
+		{
 			"title": "DevOrbit",
 			"description": "A VS Code productivity extension with a scratchpad, to-do list, reminders, focus timer, quick links, and more.",
 			"image": "in-progress",
@@ -193,14 +200,14 @@
 			"title": "UnifiedServe",
 			"description": "Co-building a centralized restaurant & café platform: POS, employee management, attendance, table and booking management, rota scheduling, and more.",
 			"image": "in-progress",
-			"url": "https://Amazon.deshpande.page",
+			"url": "https://unified-serve.web.app/",
 			"cover": ""
 		},
 		{
 			"title": "Dabba",
 			"description": "A browser extension that sandboxes external links—provides a domain overview, opens each link in an isolated environment, and only loads it in the main browser after confirmation.",
 			"image": "in-progress",
-			"url": "https://Amazon.deshpande.page",
+			"url": "",
 			"cover": ""
 		},
 		{
@@ -236,7 +243,7 @@
 			"description": "This project simulates the payment system design for Transport for London (TFL). Includes implementation of a Gatekeeper, Waypointer and Farecollector.",
 			"image": "Project-TFL.png",
 			"url": "https://github.com/kaustubh285/tfl-payment-simulation",
-			"cover": "TFL.png"
+			"cover": ""
 		},
 		{
 			"title": "Random Id Generator",

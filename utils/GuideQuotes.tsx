@@ -2,11 +2,8 @@
 import React from "react";
 
 const QUOTES = [
-	"Don't panic; plan, iterate, test—then deploy.",
-	"Striving for solutions that are 'Mostly harmless' to codebase complexity.",
-	"Remember the Answer is 42, but the requirements still need clarification.",
-	"A well-documented repository is the developer's towel. Always keep it handy.",
-	"Building scalable systems while deliberately not reinventing Marvin's melancholy AI.",
+	"Don't panic;",
+	"Answer is 42, but the requirements still need clarification.",
 ];
 
 function dayOfYear(): number {

@@ -93,7 +93,7 @@ const Intro = ({ bio }: Props) => {
 
 				<div className='text-md font-normal'>
 					<p>
-						Feel free to reach out to me if you want to help build something, or got a crazy idea and need my help with it.<br /> Email:{" "}
+						Feel free to reach out to me if you want to help build something, or got a crazy idea.<br /> Email:{" "}
 						<Link className='desc-link grad-link' href={`mailto:${bio.email}`}>
 							{bio.email}
 						</Link>
