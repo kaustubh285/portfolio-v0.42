@@ -1,4 +1,4 @@
-import GuideHint from "@/utils/GuideQuotescomponents";
+import GuideHint from "@/utils/GuideQuotes";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";

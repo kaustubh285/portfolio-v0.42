@@ -2,6 +2,7 @@
 import React from "react";
 
 const QUOTES = [
+	"Powered by improbability drive v0.42",
 	"Don't panic;",
 	"Answer is 42, but the requirements still need clarification.",
 ];

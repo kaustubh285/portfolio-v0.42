@@ -1,8 +1,8 @@
-import Chronicle from "@/components/Chroniclecomponents";
-import Navbar from "@/components/Navbarcomponents";
+import Chronicle from "@/components/Chronicle";
+import Navbar from "@/components/Navbar";
 import React from "react";
 import resumeData from "../../lib/resumeData.json";
-import Footer from "@/components/Footercomponents";
+import Footer from "@/components/Footer";
 
 const Page = () => {
 	const { bio, education, experience, other, projects, chronicles }: resume =

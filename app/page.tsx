@@ -1,12 +1,9 @@
-import Intro from "@/components/Introcomponents";
-import Navbar from "@/components/Navbarcomponents";
-import Image from "next/image";
+import Intro from "@/components/Intro";
+import Navbar from "@/components/Navbar";
 import resumeData from "../lib/resumeData.json";
-import { useEffect, useState } from "react";
-import Projects from "@/components/Projectscomponents";
-import Work from "@/components/Workcomponents";
-import Footer from "@/components/Footercomponents";
-import GuideFrame from "@/utils/GuideFramecomponents";
+import Projects from "@/components/Projects";
+import Work from "@/components/Work";
+import Footer from "@/components/Footer";
 
 export default function Home() {
 	const {

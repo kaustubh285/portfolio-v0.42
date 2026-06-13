@@ -1,7 +1,8 @@
 "use client";
 import React from "react";
 import resumeData from "../../lib/resumeData.json";
-import Navbar from "@/components/Navbarcomponents";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import { useRouter } from "next/navigation";
 
 const Page = () => {
@@ -49,7 +50,10 @@ const Page = () => {
 							</li>
 						))}
 					</ol>
-				</div>{" "}
+				</div>
+				<footer className='mb-12 w-full pt-3 px-5 md:px-20'>
+					<Footer />
+				</footer>
 			</div>
 		</div>
 	);

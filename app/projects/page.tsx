@@ -1,9 +1,9 @@
 import React from "react";
-import Navbar from "@/components/Navbarcomponents";
+import Navbar from "@/components/Navbar";
 import resumeData from "../../lib/resumeData.json";
 import Image from "next/image";
 import Link from "next/link";
-import Footer from "@/components/Footercomponents";
+import Footer from "@/components/Footer";
 
 const page = () => {
 	const resumeDat: resume = resumeData;
