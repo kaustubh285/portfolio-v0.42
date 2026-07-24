@@ -3,8 +3,7 @@
 		"firstname": "Kaustubh",
 		"lastname": "Deshpande",
 		"occupation": "Software Engineer",
-		"description": "Freelancer based out of London. Master's in Computer Science from <Link href={'https://www.cardiff.ac.uk/'}>Cardiff University</Link>, ex-Full Stack Software Engineer at <Link href={'https://www.dozee.health/'}>Dozee</Link>",
-		"description_3": "I work best at the intersection of messy real-world problems and clean code, ideally with coffee.",
+		"description_3": "I work best at the intersection of messy real world problems and a good impact, ideally with coffee.",
 		"description_2": "I tell robots and computers what to do",
 		"description_4": "... sometimes they listen.",
 		"image": "kaustubh.jpg",
@@ -40,7 +39,7 @@
 			"organisation": "Self Employed",
 			"title": "Freelance Software Engineer",
 			"years": "Sept 2024 - March 2025",
-			"description": "Designed and shipped clinic management apps for a London healthcare startup, and built a computer vision module for a PhD project in social robot navigation.",
+			"description": "Designed and shipped clinic management tools / features for a London healthcare startup, and built a computer vision module for a PhD project in social robot navigation.",
 			"url": ""
 		},
 		{
@@ -76,11 +75,11 @@
 			"title": "Bachelor's in Engineering",
 			"years": "Oct 2020",
 			"description": "Information Technology",
-			"url": "https://www.cardiff.ac.uk/"
+			"url": "https://mu.ac.in/"
 		},
 		{
 			"organisation": "Mirraw Online Services LTD",
-			"title": "Software Engineering",
+			"title": "Software Engineering Intern",
 			"years": "Dec 2019 - Jul 2020",
 			"description": "Built and shipped a transactional email microservice from scratch, and integrated ThirdWatch fraud detection into the checkout flow.",
 			"url": "https://www.mirraw.com/"
@@ -104,7 +103,7 @@
 		{
 			"school": "Cardiff University",
 			"degree": "Master of Science",
-			"graduated": "2023",
+			"graduated": "2024",
 			"description": "MSc in Advanced Computer Science"
 		},
 		{
@@ -125,8 +124,8 @@
 		{
 			"company": "Self Employed",
 			"title": "Freelance Software Engineer",
-			"years": "Aug 2024 - March 2025",
-			"description": "Designed and shipped clinic management apps for a London healthcare startup, and built a computer vision module for a PhD project in social robot navigation.",
+			"years": "Sept 2024 - March 2025",
+			"description": "Designed and shipped clinic management tools/features for a London healthcare startup, and built a computer vision module for a PhD project in social robot navigation.",
 			"url": "https://www.linkedin.com/in/kaustubh285/"
 		},
 		{
@@ -139,14 +138,14 @@
 		{
 			"company": "Mirraw Online Services LTD",
 			"title": "Software Engineering Intern",
-			"years": "Dec 2019 - Feb 2020 && Jun 2019 - Jul 2020",
+			"years": "Dec 2019 - Jul 2020",
 			"description": "Built and shipped a transactional email microservice from scratch, and integrated ThirdWatch fraud detection into the checkout flow.",
 			"url": "https://www.mirraw.com/"
 		},
 		{
 			"company": "Studio23Architects",
 			"title": "Freelancer",
-			"years": "Jun 2019 - Aug 2019",
+			"years": "Mar 2020",
 			"description": "Designed and deployed the full company website from scratch.",
 			"url": "https://studio23architects.in/"
 		},
@@ -183,179 +182,212 @@
 	],
 	"projects": [
 		{
-			"title": "Orbit",
-			"description": "Tired of third party apps changing constantly. So built a place for tasks, bookmarks, and notes with smart tags and light AI to keep things organised.",
-			"image": "Project-Orbit.png",
-			"url": "#",
-			"cover": "Orbit.png"
+			"title": "Backbrain",
+			"description": "A git aware developer journal that lives inside your repo (formerly Flux-Cap). Notes capture branch and directory context, are searchable from the CLI with recency + git-aware ranking, and AI assistants can read and write them over MCP. This is built to be a long-term project memory, committed with your code.",
+			"image": "Project-FluxCap.png",
+			"url": "https://github.com/kaustubh285/backbrain",
+			"cover": "FluxCap.png",
+			"tier": "featured"
 		},
 		{
-			"title": "Flux-Cap",
-			"description": "A git-aware CLI context manager for developers with ADHD.",
-			"image": "Project-FluxCap.png",
-			"url": "https://github.com/kaustubh285/flux-cap",
-			"cover": "FluxCap.png"
+			"title": "Pitch Percept",
+			"description": "Analyses football match footage with a custom trained YOLO model that detects and tracks players frame to frame, maps their positions, and breaks the pitch into zones for tactical analysis",
+			"image": "Project-PitchPercept.png",
+			"url": "https://github.com/kaustubh285/football_analysis_yolo/",
+			"cover": "PitchPercept.png",
+			"tier": "more"
+		},
+		{
+			"title": "Human conversation centroid",
+			"description": "ROS package built for a PhD study and my MSc Dissertation on socially aware robot navigation. Detects groups of people in conversation and computes the group's centroid, so the robot plans a path around the conversation instead of through it.",
+			"image": "Project-Ros1.png",
+			"url": "https://www.youtube.com/watch?v=_SNKl1Pvg34",
+			"cover": "Centroid.png",
+			"tier": "featured"
 		},
 		{
 			"title": "PocketMoney",
-			"description": "A privacy-first personal finance tracker that lives entirely in your browser. No accounts, no cloud, no compromises.",
+			"description": "A privacy first personal finance tracker that lives entirely in your browser. No accounts, no cloud.",
 			"image": "Project-PocketMoney.png",
 			"url": "https://pocket-money.deshpande.page/",
-			"cover": ""
+			"cover": "",
+			"tier": "more"
+		},
+		{
+			"title": "Orbit",
+			"description": "Tired of third party apps changing constantly. So built a place for tasks, bookmarks, and notes with smart tags and light AI to keep things organised.",
+			"image": "Project-Orbit.png",
+			"url": "",
+			"cover": "Orbit.png",
+			"tier": "featured"
 		},
 		{
 			"title": "Hints",
 			"description": "Get intelligent hints for terminal commands as you type them. Like IntelliSense for your shell!",
 			"image": "Project-Hints.png",
 			"url": "https://github.com/kaustubh285/hints",
-			"cover": ""
+			"cover": "",
+			"tier": "more"
+		},
+		{
+			"title": "Stripe-Subkit",
+			"description": "A TypeScript-first developer experience kit for Stripe subscriptions that sits on top of the official Stripe Node SDK.",
+			"image": "in-progress",
+			"url": "https://www.npmjs.com/package/stripe-subkit",
+			"cover": "",
+			"tier": "more"
 		},
 		{
 			"title": "DevOrbit",
-			"description": "A VS Code extension that bundles a scratchpad, to-do list, focus timer, and quick links — without leaving your editor.",
+			"description": "A VS Code extension that bundles a scratchpad, to do list, focus timer, and quick links, all without leaving your editor.",
 			"image": "in-progress",
 			"url": "",
-			"cover": ""
+			"cover": "",
+			"tier": "more"
 		},
 		{
 			"title": "UnifiedServe",
 			"description": "A co-built platform for restaurants and cafés: POS, table bookings, staff rota, and attendance in one place.",
-			"image": "in-progress",
+			"image": "Project-Unified.png",
 			"url": "https://unified-serve.web.app/",
-			"cover": ""
+			"cover": "Unified.png",
+			"tier": "featured"
 		},
 		{
 			"title": "Dabba",
 			"description": "A browser extension that previews and sandboxes external links before you open them. Inspect the domain, then decide.",
 			"image": "in-progress",
 			"url": "",
-			"cover": ""
+			"cover": "",
+			"tier": "more"
 		},
 		{
 			"title": "Event Horizon",
-			"description": "Tracks live natural events — wildfires, volcanic activity, ice cap changes, storms — on an interactive map.",
+			"description": "Tracks live natural events like wildfires, volcanic activity, ice cap changes, storms on an interactive map.",
 			"image": "Project-Event.png",
 			"url": "https://event-horizon-mzsl.vercel.app",
-			"cover": "Event.png"
-		},
-		{
-			"title": "Pitch Percept",
-			"description": "Analyses football match footage using a custom YOLO model to track players, positions, and pitch zones.",
-			"image": "Project-PitchPercept.png",
-			"url": "https://github.com/kaustubh285/football_analysis_yolo/",
-			"cover": "PitchPercept.png"
+			"cover": "Event.png",
+			"tier": "more"
 		},
 		{
 			"title": "Screenshot Organizer",
 			"description": "Uses a local LLaVa model to automatically categorise and sort screenshot folders by content.",
 			"image": "Project-Snap.png",
 			"url": "https://github.com/kaustubh285/snap-sort",
-			"cover": "Snap.png"
-		},
-		{
-			"title": "Human conversation centroid",
-			"description": "A ROS package that detects groups of people in conversation and helps a robot navigate around them.",
-			"image": "Project-Ros1.png",
-			"url": "https://www.youtube.com/watch?v=_SNKl1Pvg34",
-			"cover": "Centroid.png"
+			"cover": "",
+			"tier": "more"
 		},
 		{
 			"title": "TFL Payment System Simulation",
 			"description": "A simulation of TFL's payment system design, including a Gatekeeper, Waypointer, and Fare Collector.",
 			"image": "Project-TFL.png",
-			"url": "https://github.com/kaustubh285/tfl-payment-simulation",
-			"cover": ""
+			"url": "",
+			"cover": "",
+			"tier": "more"
 		},
 		{
 			"title": "Python Tetris Engine",
-			"description": "Classic Tetris engine built in Python — gravity, row-clearing, and piece rotation, all from scratch.",
+			"description": "Classic Tetris engine built in Python gravity, row clearing, and piece rotation, all from scratch.",
 			"image": "Project-Tetris.png",
 			"url": "https://github.com/kaustubh285/tetris_python",
-			"cover": "Tetris.png"
+			"cover": "Tetris.png",
+			"tier": "more"
 		},
 		{
 			"title": "MortyDex - A Rick and Morty Project",
-			"description": "A Rick and Morty character browser built like a Pokédex — grid view, search, and individual character pages.",
+			"description": "A Rick and Morty website inspired by a Pokédex.",
 			"image": "Project-MortyDex.png",
 			"url": "https://fullstack-rick-n-morty.vercel.app/",
-			"cover": "MortyDex.png"
+			"cover": "MortyDex.png",
+			"tier": "more"
 		},
 		{
 			"title": "Weather Application",
-			"description": "Real-time weather with graphs, built with Next.js and GraphQL.",
+			"description": "A weather app with graphs, built with Next.js and GraphQL",
 			"image": "Project-Weather.png",
 			"url": "https://weather.deshpande.page",
-			"cover": ""
+			"cover": "",
+			"tier": "early"
 		},
 		{
 			"title": "Ticketing Application",
 			"description": "A simple task tracker for day-to-day work.",
 			"image": "Project-Ticket.png",
-			"url": "#",
-			"cover": ""
-		},
-		{
-			"title": "Google Clone",
-			"description": "Google search UI clone built with React and Material UI.",
-			"image": "Project-Google.png",
-			"url": "https://Google.deshpande.page",
-			"cover": ""
-		},
-		{
-			"title": "Amazon Clone",
-			"description": "Amazon storefront clone built with React and Material UI.",
-			"image": "Project-Amazon.png",
-			"url": "https://Amazon.deshpande.page",
-			"cover": ""
-		},
-		{
-			"title": "Netflix Clone",
-			"description": "Netflix UI clone with live data from TMDB, built with React.",
-			"image": "Project-Netflix.png",
-			"url": "https://Netflix.deshpande.page",
-			"cover": ""
-		},
-		{
-			"title": "Hulu Clone",
-			"description": "Hulu UI clone built with React and Material UI.",
-			"image": "Project-Hulu.png",
-			"url": "https://Hulu.deshpande.page",
-			"cover": ""
+			"url": "",
+			"cover": "",
+			"tier": "more"
 		},
 		{
 			"title": "Studio23Architects.in",
 			"description": "Full website built and deployed from scratch for a Mumbai architecture firm.",
 			"image": "Project-Studio.png",
 			"url": "https://Studio23Architects.in",
-			"cover": ""
+			"cover": "",
+			"tier": "more"
+		},
+		{
+			"title": "Baymax",
+			"description": "Inspired by the Disney character, a Raspberry Pi bot that listens for symptoms and suggests basic home remedies.",
+			"image": "Project-Baymax.jpg",
+			"url": "",
+			"cover": "",
+			"tier": "more"
+		},
+		{
+			"title": "Google Clone",
+			"description": "Google search UI clone built with React and Material UI.",
+			"image": "Project-Google.png",
+			"url": "https://Google.deshpande.page",
+			"cover": "",
+			"tier": "early"
+		},
+		{
+			"title": "Amazon Clone",
+			"description": "Amazon storefront clone built with React and Material UI.",
+			"image": "Project-Amazon.png",
+			"url": "https://Amazon.deshpande.page",
+			"cover": "",
+			"tier": "early"
+		},
+		{
+			"title": "Netflix Clone",
+			"description": "Netflix UI clone with live data from TMDB, built with React.",
+			"image": "Project-Netflix.png",
+			"url": "https://Netflix.deshpande.page",
+			"cover": "",
+			"tier": "early"
+		},
+		{
+			"title": "Hulu Clone",
+			"description": "Hulu UI clone built with React and Material UI.",
+			"image": "Project-Hulu.png",
+			"url": "https://Hulu.deshpande.page",
+			"cover": "",
+			"tier": "early"
 		},
 		{
 			"title": "Airbnb Clone",
 			"description": "Airbnb listing UI clone built with React and Material UI.",
 			"image": "Project-Airbnb.png",
 			"url": "https://Airbnb.deshpande.page",
-			"cover": ""
+			"cover": "",
+			"tier": "early"
 		},
 		{
 			"title": "Discord Clone",
 			"description": "Discord UI clone built with React and Material UI.",
 			"image": "Project-Discord.png",
 			"url": "https://Discord-clone-b97e1.web.app",
-			"cover": ""
-		},
-		{
-			"title": "Baymax",
-			"description": "Inspired by the Disney character, a Raspberry Pi bot that listens for symptoms and suggests basic home remedies.",
-			"image": "Project-Baymax.jpg",
-			"url": "#",
-			"cover": ""
+			"cover": "",
+			"tier": "early"
 		},
 		{
 			"title": "Zoom Clone",
 			"description": "Browser-based video call clone built with Node.js.",
 			"image": "Project-Zoom.png",
-			"url": "https://calm-sands-55757.herokuapp.com/",
-			"cover": ""
+			"url": "",
+			"cover": "",
+			"tier": "early"
 		}
 	],
 	"chronicles": [
