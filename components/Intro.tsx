@@ -91,6 +91,10 @@ const Intro = ({ bio }: Props) => {
 					</span>
 				</div>
 
+				<div className='text-lg w-full md:w-9/12 text-[#ffffffb5]'>
+					{bio.description_3}
+				</div>
+
 				<div className='text-md font-normal'>
 					<p>
 						Feel free to reach out to me if you want to help build something, or got a crazy idea.<br /> Email:{" "}

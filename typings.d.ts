@@ -12,8 +12,8 @@ interface bio {
   firstname: string;
   lastname: string;
   occupation: string;
-  description: string;
   description_2: string;
+  description_3: string;
   description_4: string;
   image: string;
   bio: string;
@@ -60,6 +60,7 @@ interface project {
   image: string;
   url: string;
   cover: string;
+  tier: string;
 }
 
 interface timeline {
